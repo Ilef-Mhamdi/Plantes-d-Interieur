@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main_gradient"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧠 Conseils et FAQ"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#23422A"
+            android:layout_marginBottom="12dp" />
+
+        <!-- ASTUCES (accordéon) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🌿 Astuces pratiques"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#23422A"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Astuce 1 (titre) -->
+            <LinearLayout
+                android:id="@+id/btnTip1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="10dp"
+                android:background="#F4F7F2"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🌱 Bien choisir ses premières plantes"
+                    android:textSize="14sp"
+                    android:textColor="#23422A" />
+
+                <TextView
+                    android:id="@+id/tvTip1Arrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="▼"
+                    android:textColor="#7FA685" />
+            </LinearLayout>
+
+            <!-- Astuce 1 (contenu) -->
+            <TextView
+                android:id="@+id/tvTip1Content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="#23422A"
+                android:lineSpacingExtra="4dp"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="8dp"
+                android:visibility="gone"
+                android:text="Commence par des plantes “Facile” comme le Pothos, la ZZ ou la Snake Plant. Elles pardonnent les erreurs d’arrosage et s’adaptent à beaucoup d’environnements." />
+
+            <!-- Astuce 2 (titre) -->
+            <LinearLayout
+                android:id="@+id/btnTip2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="10dp"
+                android:background="#F4F7F2"
+                android:gravity="center_vertical"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="4dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="💧 Gérer l’arrosage sans stress"
+                    android:textSize="14sp"
+                    android:textColor="#23422A" />
+
+                <TextView
+                    android:id="@+id/tvTip2Arrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="▼"
+                    android:textColor="#7FA685" />
+            </LinearLayout>
+
+            <!-- Astuce 2 (contenu) -->
+            <TextView
+                android:id="@+id/tvTip2Content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="#23422A"
+                android:lineSpacingExtra="4dp"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="8dp"
+                android:visibility="gone"
+                android:text="Touchez le terreau : s’il est sec en surface, vous pouvez arroser. Évitez d’arroser “par habitude” tous les X jours, chaque plante et chaque pièce réagit différemment." />
+        </LinearLayout>
+
+        <!-- FAQ (accordéon) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="❓ Questions fréquentes"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#23422A"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Question 1 -->
+            <LinearLayout
+                android:id="@+id/btnFaq1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="10dp"
+                android:background="#F4F7F2"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🤔 Pourquoi mes feuilles jaunissent ?"
+                    android:textSize="14sp"
+                    android:textColor="#23422A" />
+
+                <TextView
+                    android:id="@+id/tvFaq1Arrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="▼"
+                    android:textColor="#7FA685" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvFaq1Content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="#23422A"
+                android:lineSpacingExtra="4dp"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="8dp"
+                android:visibility="gone"
+                android:text="Le plus souvent : trop d’eau ou un pot sans bon drainage. Laissez sécher le terreau plus longtemps et vérifiez qu’il y a un trou au fond du pot." />
+
+            <!-- Question 2 -->
+            <LinearLayout
+                android:id="@+id/btnFaq2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="10dp"
+                android:background="#F4F7F2"
+                android:gravity="center_vertical"
+                android:layout_marginTop="4dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🌞 Ma plante manque‑t‑elle de lumière ?"
+                    android:textSize="14sp"
+                    android:textColor="#23422A" />
+
+                <TextView
+                    android:id="@+id/tvFaq2Arrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="▼"
+                    android:textColor="#7FA685" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvFaq2Content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="#23422A"
+                android:lineSpacingExtra="4dp"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="8dp"
+                android:visibility="gone"
+                android:text="Si les nouvelles feuilles sont petites, pâles, et que les tiges s’allongent beaucoup, c’est souvent un manque de lumière. Rapprochez la plante d’une fenêtre (sans soleil direct)." />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
